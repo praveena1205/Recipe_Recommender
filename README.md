@@ -61,7 +61,6 @@ git clone https://github.com/praveena1205/Recipe_Recommender.git
 
 ## 🔮 Future Improvements
 
-- User Login & Authentication
 - Backend Database Integration
 - AI-based Recipe Recommendations
 - Dark Mode
