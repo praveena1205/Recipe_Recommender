@@ -38,15 +38,9 @@ Recipe-Recommender/
 
 ## 🚀 Getting Started
 
-1. Clone the repository
+1. Open the project folder.
 
-```bash
-git clone https://github.com/praveena1205/Recipe_Recommender.git
-```
-
-2. Open the project folder.
-
-3. Open `index.html` in your browser.
+2. Open `index.html` in your browser.
 
 ## 📸 Screenshots
 
